@@ -4,7 +4,7 @@ const transactions = [
   { buyer: 'Budi', category: 'Buku', amount: 120000 },
   { buyer: 'Ayu', category: 'Elektronik', amount: 270000 },
   { buyer: 'Citra', category: 'Fashion', amount: 130000 },
-  { buyer: 'Budi', category: 'Buku', amount: 100000 }
+  { buyer: 'Budi', category: 'Buku', amount: 100000 },
 ];
 
 // a. Menghitung total seluruh pendapatan
